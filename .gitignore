@@ -1,4 +1,8 @@
 # Ignore Python virtual environment
+videos
+videos/
+penv
+penv/
 env
 env/
 venv/
